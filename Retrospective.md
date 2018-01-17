@@ -9,4 +9,5 @@ Welcome to the group-a-mypage wiki!
 3. bootstrap.js version does not keep same. 
 
 ## Action Plan:
-1. Code merge need more team work. Public part could be updated by one member. 
+1. Code merge need more team work. @all
+2. Public part could be updated by one member. @Bill
